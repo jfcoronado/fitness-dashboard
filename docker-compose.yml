@@ -1,0 +1,11 @@
+services:
+  fitness-dashboard:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./data:/app/data
+      - ./db:/app/db
